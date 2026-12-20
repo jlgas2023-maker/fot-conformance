@@ -4558,5 +4558,13 @@
     "rpcLatencyMs": 148,
     "indexingLagBlocks": null,
     "verifiedPct": null
+  },
+  {
+    "file": "2026-12-20T19-35-25-693Z.json",
+    "fetchedAt": "2026-12-20T19:35:25.693Z",
+    "rpcOk": true,
+    "rpcLatencyMs": 212,
+    "indexingLagBlocks": null,
+    "verifiedPct": null
   }
 ]
