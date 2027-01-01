@@ -3622,5 +3622,13 @@
     "onChainSupply": 607114188.7711179,
     "maxAbsPercentDelta": 0.00000657207504508015,
     "burnChecksAgree": false
+  },
+  {
+    "file": "2027-01-01T06-49-30-013Z.json",
+    "fetchedAt": "2027-01-01T06:49:30.013Z",
+    "block": 150987780,
+    "onChainSupply": 607114188.7711179,
+    "maxAbsPercentDelta": 0.00000657207504508015,
+    "burnChecksAgree": false
   }
 ]
