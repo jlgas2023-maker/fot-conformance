@@ -2,7 +2,7 @@
   "token": "0x9e5e02F5C9ea48931d4e8f488089103e93F925fF",
   "symbol": "TACO",
   "chain": "Robinhood Chain",
-  "checkedAt": "2027-01-01T12:42:29.634Z",
+  "checkedAt": "2027-01-02T11:23:05.283Z",
   "verdict": "clean",
   "verdictReason": [
     "no_fee_logic_detected"
